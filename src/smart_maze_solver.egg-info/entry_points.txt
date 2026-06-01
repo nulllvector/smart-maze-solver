@@ -1,0 +1,2 @@
+[console_scripts]
+smart-maze-solver = smart_maze_solver.game:main
